@@ -1,0 +1,14 @@
+# Ignorar secretos excepto .gitkeep
+segredos/*
+!segredos/.gitkeep
+
+# Ignorar copias de seguridad excepto .gitkeep
+copias/*
+!copias/.gitkeep
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
