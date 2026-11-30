@@ -12,6 +12,10 @@ jobs:
 
     env:
       BD_HOST_PROD: host.docker.internal
+      BD_NOME: biblioteca
+      BD_USUARIO: biblio
+      PORTO_WEB: "8080"
+      VERSION: latest
 
     services:
       servidor-bd:
