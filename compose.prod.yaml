@@ -9,8 +9,6 @@ services:
     depends_on: !reset []
     networks: !override
       - front
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
     deploy:
       resources:
         limits:
@@ -23,8 +21,6 @@ services:
     depends_on: !reset []
     networks: !override
       - front
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
 
   copia:
     environment:
@@ -32,8 +28,6 @@ services:
     depends_on: !reset []
     networks: !override
       - front
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
 
 secrets:
   bd_password:
