@@ -12,3 +12,8 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+segredos/*.txt
+copias/*.sql
+.env
+compose.override.yml
